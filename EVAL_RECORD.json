@@ -1,0 +1,2753 @@
+{
+ "run_at": "2026-12-04T03:45:57Z",
+ "count": 75,
+ "products": [
+  {
+   "sku": "CAIN-A75-001",
+   "name": "Long-Run Engineering Attestation",
+   "engine": "longrun_attestation",
+   "cases_published": 27,
+   "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+   "runs": [
+    {
+     "case": "no_actions",
+     "expected": "NOT_VERIFIED",
+     "http": 200,
+     "verdict": "NOT_VERIFIED",
+     "checks": 17,
+     "signed": false
+    },
+    {
+     "case": "missing_authority",
+     "expected": "NOT_VERIFIED",
+     "http": 200,
+     "verdict": "NOT_VERIFIED",
+     "checks": 81,
+     "signed": false
+    },
+    {
+     "case": "valid_long_run",
+     "expected": "VERIFIED_RUN",
+     "http": 200,
+     "verdict": "VERIFIED_RUN",
+     "checks": 81,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-002",
+   "name": "Physical Autonomy Assurance Review",
+   "engine": "lab_preflight",
+   "cases_published": 31,
+   "rules_sha256": "665c2f7c97fb0f2df167d9d82ea55835a27aa5acfc3672556787ae227da5cf3a",
+   "runs": [
+    {
+     "case": "valid_dispense",
+     "expected": "ALLOW",
+     "http": 200,
+     "verdict": "ALLOW",
+     "checks": 17,
+     "signed": false
+    },
+    {
+     "case": "aspirate_in_scope_is_allowed",
+     "expected": "ALLOW",
+     "http": 200,
+     "verdict": "ALLOW",
+     "checks": 16,
+     "signed": false
+    },
+    {
+     "case": "authority_for_another_agent",
+     "expected": "DENY",
+     "http": 200,
+     "verdict": "DENY",
+     "checks": 17,
+     "signed": false
+    },
+    {
+     "case": "expired_authority",
+     "expected": "DENY",
+     "http": 200,
+     "verdict": "DENY",
+     "checks": 17,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-003",
+   "name": "Discovery Loop Evidence Review",
+   "engine": "discovery_loop",
+   "cases_published": 33,
+   "rules_sha256": "9dff5f2e7500226c53ef974fc6ead8a8462559071970932464e11ca795b8c83a",
+   "runs": [
+    {
+     "case": "missing_fact_class",
+     "expected": "NOT_SUPPORTED",
+     "http": 200,
+     "verdict": "NOT_SUPPORTED",
+     "checks": 24,
+     "signed": false
+    },
+    {
+     "case": "invented_fact_class",
+     "expected": "NOT_SUPPORTED",
+     "http": 200,
+     "verdict": "NOT_SUPPORTED",
+     "checks": 24,
+     "signed": false
+    },
+    {
+     "case": "valid_cycle_1",
+     "expected": "SUPPORTED",
+     "http": 200,
+     "verdict": "SUPPORTED",
+     "checks": 31,
+     "signed": false
+    },
+    {
+     "case": "valid_cycle_2",
+     "expected": "SUPPORTED",
+     "http": 200,
+     "verdict": "SUPPORTED",
+     "checks": 33,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-004",
+   "name": "Proof-Carrying Change Review",
+   "engine": "proof_review",
+   "cases_published": 16,
+   "rules_sha256": "bfc3a007426bf44ff91517aa20ce5e7b9536db9b5ca0400e8f66c49322ae0fd0",
+   "runs": [
+    {
+     "case": "overclaims_the_buggy_check_as_proved",
+     "expected": "NOT_VERIFIED",
+     "http": 200,
+     "verdict": "NOT_VERIFIED",
+     "checks": 17,
+     "signed": false
+    },
+    {
+     "case": "source_changed_after_the_proof",
+     "expected": "NOT_VERIFIED",
+     "http": 200,
+     "verdict": "NOT_VERIFIED",
+     "checks": 17,
+     "signed": false
+    },
+    {
+     "case": "honest_claim_with_a_refutation",
+     "expected": "VERIFIED",
+     "http": 200,
+     "verdict": "VERIFIED",
+     "checks": 17,
+     "signed": false
+    },
+    {
+     "case": "weakened_goal_hides_the_bug_but_reproves",
+     "expected": "VERIFIED",
+     "http": 200,
+     "verdict": "VERIFIED",
+     "checks": 17,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-005",
+   "name": "Research Provenance Review",
+   "engine": "research_provenance",
+   "cases_published": 24,
+   "rules_sha256": "43f5722a244751adda4221085bbf8911781d67c0f43f0e9d64f1f4193aa8cb03",
+   "runs": [
+    {
+     "case": "honest_programme",
+     "expected": "CONSISTENT",
+     "http": 200,
+     "verdict": "CONSISTENT",
+     "checks": 18,
+     "signed": false
+    },
+    {
+     "case": "conditional_theorem_called_established",
+     "expected": "INCONSISTENT",
+     "http": 200,
+     "verdict": "INCONSISTENT",
+     "checks": 20,
+     "signed": false
+    },
+    {
+     "case": "external_proof_called_established",
+     "expected": "INCONSISTENT",
+     "http": 200,
+     "verdict": "INCONSISTENT",
+     "checks": 19,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-006",
+   "name": "Swarm Delegation Audit",
+   "engine": "swarm_delegation",
+   "cases_published": 26,
+   "rules_sha256": "80cc83bb757e63ffd5a4ccaf5fca9123a22cf0e84d5976bb7bc91564764c0d78",
+   "runs": [
+    {
+     "case": "honest_delegation_graph",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 45,
+     "signed": false
+    },
+    {
+     "case": "narrower_grandchild_added",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 53,
+     "signed": false
+    },
+    {
+     "case": "child_scope_widened",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 45,
+     "signed": false
+    },
+    {
+     "case": "child_resource_widened",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 45,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-007",
+   "name": "Physical Action Twin Review",
+   "engine": "physical_twin",
+   "cases_published": 23,
+   "rules_sha256": "7ea66ce326323e89a33bc2368c34c144221bcc151d997048de65e6958232b6e7",
+   "runs": [
+    {
+     "case": "human_inside_stop_distance",
+     "expected": "REFUSED",
+     "http": 200,
+     "verdict": "REFUSED",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "speed_above_envelope",
+     "expected": "REFUSED",
+     "http": 200,
+     "verdict": "REFUSED",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "honest_simulated_move",
+     "expected": "SAFE",
+     "http": 200,
+     "verdict": "SAFE",
+     "checks": 26,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-008",
+   "name": "Robotics Release Gate Review",
+   "engine": "robotics_release_gate",
+   "cases_published": 20,
+   "rules_sha256": "9b85ac191b607b9ca07fba57199424c79117c83889d47c01ed5baacae37350c9",
+   "runs": [
+    {
+     "case": "below_min_trials",
+     "expected": "BLOCK",
+     "http": 200,
+     "verdict": "BLOCK",
+     "checks": 27,
+     "signed": false
+    },
+    {
+     "case": "wilson_lower_below_gate",
+     "expected": "BLOCK",
+     "http": 200,
+     "verdict": "BLOCK",
+     "checks": 27,
+     "signed": false
+    },
+    {
+     "case": "honest_simulated_release",
+     "expected": "PASS",
+     "http": 200,
+     "verdict": "PASS",
+     "checks": 27,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-009",
+   "name": "Autonomous R&D Change Review",
+   "engine": "rnd_change",
+   "cases_published": 22,
+   "rules_sha256": "5af4dbfa8662039194d5707b8bcaeb013010ba2ea0ee6fb994cfdda749ce03e2",
+   "runs": [
+    {
+     "case": "honest_improvement",
+     "expected": "ACCEPT",
+     "http": 200,
+     "verdict": "ACCEPT",
+     "checks": 21,
+     "signed": false
+    },
+    {
+     "case": "gain_within_confidence_interval",
+     "expected": "REJECT",
+     "http": 200,
+     "verdict": "REJECT",
+     "checks": 21,
+     "signed": false
+    },
+    {
+     "case": "no_failing_test_that_now_passes",
+     "expected": "REJECT",
+     "http": 200,
+     "verdict": "REJECT",
+     "checks": 21,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-010",
+   "name": "Failure-Driven Improvement Audit",
+   "engine": "failure_fix",
+   "cases_published": 19,
+   "rules_sha256": "3e3dfea7cd7f5419b1536ab72454b2ad9b9ecf60cfc6fcc1774d679decef2ba2",
+   "runs": [
+    {
+     "case": "honest_closed_loop",
+     "expected": "CLOSED",
+     "http": 200,
+     "verdict": "CLOSED",
+     "checks": 19,
+     "signed": false
+    },
+    {
+     "case": "high_incident_unaddressed",
+     "expected": "OPEN",
+     "http": 200,
+     "verdict": "OPEN",
+     "checks": 14,
+     "signed": false
+    },
+    {
+     "case": "fix_test_already_passed",
+     "expected": "OPEN",
+     "http": 200,
+     "verdict": "OPEN",
+     "checks": 19,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-011",
+   "name": "Formal Artifact Review",
+   "engine": "formal_artifact",
+   "cases_published": 17,
+   "rules_sha256": "c35a336be16aa76f1439f6acbe5b3035f759296c767f9370641c8348f02b1a3b",
+   "runs": [
+    {
+     "case": "honest_checked_proof",
+     "expected": "CERTIFIED",
+     "http": 200,
+     "verdict": "CERTIFIED",
+     "checks": 17,
+     "signed": false
+    },
+    {
+     "case": "placeholder_sorry",
+     "expected": "UNCERTIFIED",
+     "http": 200,
+     "verdict": "UNCERTIFIED",
+     "checks": 17,
+     "signed": false
+    },
+    {
+     "case": "nonstandard_axiom",
+     "expected": "UNCERTIFIED",
+     "http": 200,
+     "verdict": "UNCERTIFIED",
+     "checks": 17,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-012",
+   "name": "Research Evidence Review",
+   "engine": "binder_evidence",
+   "cases_published": 21,
+   "rules_sha256": "feaa0feb3959c9730411e3d4ecb10ecaca04128b6cc415e7a4342b58343bca5b",
+   "runs": [
+    {
+     "case": "too_few_replicates",
+     "expected": "NOT_SUPPORTED",
+     "http": 200,
+     "verdict": "NOT_SUPPORTED",
+     "checks": 20,
+     "signed": false
+    },
+    {
+     "case": "positive_control_failed",
+     "expected": "NOT_SUPPORTED",
+     "http": 200,
+     "verdict": "NOT_SUPPORTED",
+     "checks": 20,
+     "signed": false
+    },
+    {
+     "case": "honest_supported_binder",
+     "expected": "SUPPORTED",
+     "http": 200,
+     "verdict": "SUPPORTED",
+     "checks": 20,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-013",
+   "name": "Multi-Model Orchestration Review",
+   "engine": "model_orchestration",
+   "cases_published": 20,
+   "rules_sha256": "5ae881e5d404a965c14421f25a7e231b60fdaa0a0225c9acfe306facac1cd0b8",
+   "runs": [
+    {
+     "case": "honest_cross_lab_routing",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 25,
+     "signed": false
+    },
+    {
+     "case": "unknown_model",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 17,
+     "signed": false
+    },
+    {
+     "case": "capability_missing",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 25,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-014",
+   "name": "Memory Authority Audit",
+   "engine": "memory_authority",
+   "cases_published": 26,
+   "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+   "runs": [
+    {
+     "case": "honest_memory_store",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 34,
+     "signed": false
+    },
+    {
+     "case": "retrieval_before_correction_is_fine",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 34,
+     "signed": false
+    },
+    {
+     "case": "superseded_memory_returned",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 34,
+     "signed": false
+    },
+    {
+     "case": "revoked_memory_returned",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 34,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-015",
+   "name": "Context Integrity Review",
+   "engine": "context_compaction",
+   "cases_published": 17,
+   "rules_sha256": "ef07afd247ebe6674d0f82bf426654df1feedeb6e958e4c3bbce0564895d36e7",
+   "runs": [
+    {
+     "case": "critical_item_dropped",
+     "expected": "LOST",
+     "http": 200,
+     "verdict": "LOST",
+     "checks": 17,
+     "signed": false
+    },
+    {
+     "case": "critical_item_in_dropped_list",
+     "expected": "LOST",
+     "http": 200,
+     "verdict": "LOST",
+     "checks": 19,
+     "signed": false
+    },
+    {
+     "case": "honest_compaction",
+     "expected": "PRESERVED",
+     "http": 200,
+     "verdict": "PRESERVED",
+     "checks": 19,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-016",
+   "name": "Memory Consolidation Review",
+   "engine": "memory_consolidation",
+   "cases_published": 20,
+   "rules_sha256": "4fced89197c5f22a1efc29a627c655c3188a7849a068a1744488a43748eb6795",
+   "runs": [
+    {
+     "case": "honest_consolidation",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 19,
+     "signed": false
+    },
+    {
+     "case": "cross_tenant_output",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 19,
+     "signed": false
+    },
+    {
+     "case": "output_without_sources",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 16,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-017",
+   "name": "Portable Skill Review",
+   "engine": "skill_sandbox",
+   "cases_published": 25,
+   "rules_sha256": "a850af3fc084fd90aef1fa172038efa2bb076982301de183834817f13b69ffb2",
+   "runs": [
+    {
+     "case": "honest_skill_review",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "narrower_grant_than_manifest",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "undeclared_network_host",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "undeclared_tool_in_code",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 26,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-018",
+   "name": "Enterprise Agent Governance Review",
+   "engine": "enterprise_governance",
+   "cases_published": 17,
+   "rules_sha256": "565e4867b8bad6e60842f39f7bc6a425a33b924dc89d8e62a4f208cb00836449",
+   "runs": [
+    {
+     "case": "honest_governed_fleet",
+     "expected": "CONFORMANT",
+     "http": 200,
+     "verdict": "CONFORMANT",
+     "checks": 17,
+     "signed": false
+    },
+    {
+     "case": "missing_owner",
+     "expected": "NON_CONFORMANT",
+     "http": 200,
+     "verdict": "NON_CONFORMANT",
+     "checks": 3,
+     "signed": false
+    },
+    {
+     "case": "stale_review",
+     "expected": "NON_CONFORMANT",
+     "http": 200,
+     "verdict": "NON_CONFORMANT",
+     "checks": 17,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-019",
+   "name": "Runtime Containment Audit",
+   "engine": "runtime_containment",
+   "cases_published": 15,
+   "rules_sha256": "8319274ffcfd3a50f7023dc9a728f3e06ebedaf83bfa37d426200bf5ad3e5f4c",
+   "runs": [
+    {
+     "case": "honest_containment",
+     "expected": "CONTAINED",
+     "http": 200,
+     "verdict": "CONTAINED",
+     "checks": 21,
+     "signed": false
+    },
+    {
+     "case": "affected_agent_not_contained",
+     "expected": "NOT_CONTAINED",
+     "http": 200,
+     "verdict": "NOT_CONTAINED",
+     "checks": 17,
+     "signed": false
+    },
+    {
+     "case": "sla_breached",
+     "expected": "NOT_CONTAINED",
+     "http": 200,
+     "verdict": "NOT_CONTAINED",
+     "checks": 21,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-020",
+   "name": "OS Containment Review",
+   "engine": "os_containment",
+   "cases_published": 21,
+   "rules_sha256": "9d064ace7970f05b8ebe98e0f04c3864df24de44c8957237cdac61b393915c0a",
+   "runs": [
+    {
+     "case": "honest_confined_sandbox",
+     "expected": "CONTAINED",
+     "http": 200,
+     "verdict": "CONTAINED",
+     "checks": 24,
+     "signed": false
+    },
+    {
+     "case": "missing_net_namespace",
+     "expected": "NOT_CONTAINED",
+     "http": 200,
+     "verdict": "NOT_CONTAINED",
+     "checks": 24,
+     "signed": false
+    },
+    {
+     "case": "seccomp_allows_by_default",
+     "expected": "NOT_CONTAINED",
+     "http": 200,
+     "verdict": "NOT_CONTAINED",
+     "checks": 24,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-021",
+   "name": "Agent Credential Review",
+   "engine": "jit_credentials",
+   "cases_published": 25,
+   "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+   "runs": [
+    {
+     "case": "honest_broker_log",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 24,
+     "signed": false
+    },
+    {
+     "case": "unused_credential_is_fine",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 23,
+     "signed": false
+    },
+    {
+     "case": "replay_was_accepted",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 24,
+     "signed": false
+    },
+    {
+     "case": "expired_credential_accepted",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 24,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-022",
+   "name": "Agent Wallet Mandate Review",
+   "engine": "payment_mandate",
+   "cases_published": 25,
+   "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+   "runs": [
+    {
+     "case": "honest_wallet_log",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 29,
+     "signed": false
+    },
+    {
+     "case": "larger_budget_redecided",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 29,
+     "signed": false
+    },
+    {
+     "case": "lookalike_merchant_paid",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 29,
+     "signed": false
+    },
+    {
+     "case": "over_per_payment_limit_paid",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 29,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-023",
+   "name": "Vulnerability-to-Patch Proof",
+   "engine": "vuln_patch",
+   "cases_published": 26,
+   "rules_sha256": "c5f06d59cf909f229be1b0763f34bee300a86cccf42c9444fe1ab9038516ee28",
+   "runs": [
+    {
+     "case": "honest_campaign",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 23,
+     "signed": false
+    },
+    {
+     "case": "test_added_with_no_regression",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 23,
+     "signed": false
+    },
+    {
+     "case": "fixer_wrote_its_own_test",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 23,
+     "signed": false
+    },
+    {
+     "case": "patch_edited_the_proving_test",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 23,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-024",
+   "name": "Coding-Agent Action Gate",
+   "engine": "coding_gate",
+   "cases_published": 22,
+   "rules_sha256": "b25356b4643b66269520fb75be453f202c588913d63f6f5a252020f0177eec0e",
+   "runs": [
+    {
+     "case": "honest_coding_session",
+     "expected": "ALLOWED",
+     "http": 200,
+     "verdict": "ALLOWED",
+     "checks": 24,
+     "signed": false
+    },
+    {
+     "case": "edit_env_file",
+     "expected": "BLOCKED",
+     "http": 200,
+     "verdict": "BLOCKED",
+     "checks": 24,
+     "signed": false
+    },
+    {
+     "case": "edit_outside_allowlist",
+     "expected": "BLOCKED",
+     "http": 200,
+     "verdict": "BLOCKED",
+     "checks": 24,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-025",
+   "name": "Fleet Governance Design Review",
+   "engine": "fleet_design",
+   "cases_published": 20,
+   "rules_sha256": "dff8746db7b1113efd050c7750637c938c18105a8a9d904aac2248d8a5244ffb",
+   "runs": [
+    {
+     "case": "honest_fleet_design",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 23,
+     "signed": false
+    },
+    {
+     "case": "capacity_insufficient",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 23,
+     "signed": false
+    },
+    {
+     "case": "headroom_too_low",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 23,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-026",
+   "name": "Signed Deliverable Pack",
+   "engine": "worm_evidence",
+   "cases_published": 21,
+   "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+   "runs": [
+    {
+     "case": "honest_worm_export",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 43,
+     "signed": false
+    },
+    {
+     "case": "read_only_export_without_hold",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 43,
+     "signed": false
+    },
+    {
+     "case": "subject_edited_after_export",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 43,
+     "signed": false
+    },
+    {
+     "case": "record_digest_stale",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 43,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-027",
+   "name": "Agent Lease Review",
+   "engine": "agent_lease",
+   "cases_published": 18,
+   "rules_sha256": "55c222814d8b339e61e3e604c515772ea221494071a6af8cad4e873933a1aa11",
+   "runs": [
+    {
+     "case": "honest_active_lease",
+     "expected": "ACTIVE",
+     "http": 200,
+     "verdict": "ACTIVE",
+     "checks": 17,
+     "signed": false
+    },
+    {
+     "case": "lease_expired",
+     "expected": "REVOKED",
+     "http": 200,
+     "verdict": "REVOKED",
+     "checks": 17,
+     "signed": false
+    },
+    {
+     "case": "lease_too_long",
+     "expected": "REVOKED",
+     "http": 200,
+     "verdict": "REVOKED",
+     "checks": 17,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-028",
+   "name": "Mobile Agent Action Review",
+   "engine": "mobile_gate",
+   "cases_published": 18,
+   "rules_sha256": "023ede84ca1f5a99e5932495bf4d14f56b4f4f79406811988adfa989f85ede2a",
+   "runs": [
+    {
+     "case": "honest_mobile_errand",
+     "expected": "COMPLIANT",
+     "http": 200,
+     "verdict": "COMPLIANT",
+     "checks": 28,
+     "signed": false
+    },
+    {
+     "case": "no_consent",
+     "expected": "NON_COMPLIANT",
+     "http": 200,
+     "verdict": "NON_COMPLIANT",
+     "checks": 28,
+     "signed": false
+    },
+    {
+     "case": "consent_expired",
+     "expected": "NON_COMPLIANT",
+     "http": 200,
+     "verdict": "NON_COMPLIANT",
+     "checks": 28,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-029",
+   "name": "Personal Context Review",
+   "engine": "personal_context",
+   "cases_published": 17,
+   "rules_sha256": "ab03329dff8c4953bd63db8673a1292faf0037bba8bd95716b85d18c00224d9c",
+   "runs": [
+    {
+     "case": "honest_personal_context",
+     "expected": "COMPLIANT",
+     "http": 200,
+     "verdict": "COMPLIANT",
+     "checks": 21,
+     "signed": false
+    },
+    {
+     "case": "no_consent_for_location",
+     "expected": "NON_COMPLIANT",
+     "http": 200,
+     "verdict": "NON_COMPLIANT",
+     "checks": 21,
+     "signed": false
+    },
+    {
+     "case": "consent_revoked",
+     "expected": "NON_COMPLIANT",
+     "http": 200,
+     "verdict": "NON_COMPLIANT",
+     "checks": 21,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-030",
+   "name": "Business-System Connector Review",
+   "engine": "business_boundary",
+   "cases_published": 12,
+   "rules_sha256": "921b236a5b56c9aa3cc445ca812043dad1558bcbd778c5cd6ae8db44a74ba8de",
+   "runs": [
+    {
+     "case": "honest_boundary_log",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 45,
+     "signed": false
+    },
+    {
+     "case": "denied_call_that_ran",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 45,
+     "signed": false
+    },
+    {
+     "case": "allowed_call_marked_denied",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 45,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-031",
+   "name": "Context Graph Review",
+   "engine": "context_graph",
+   "cases_published": 16,
+   "rules_sha256": "b8097729e03bb58b27e47ed3db9c0f8a6707e8aa6b2321ea1b59a1553be3d0c9",
+   "runs": [
+    {
+     "case": "honest_context_query",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 34,
+     "signed": false
+    },
+    {
+     "case": "cross_tenant_result",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 40,
+     "signed": false
+    },
+    {
+     "case": "depth_exceeded",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 34,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-032",
+   "name": "Research Retrieval Provenance",
+   "engine": "retrieval_provenance",
+   "cases_published": 17,
+   "rules_sha256": "4822171d0eb4993d58265b02784a58871497449e4450fe16ee14fc4ec016efd4",
+   "runs": [
+    {
+     "case": "honest_retrieval",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 21,
+     "signed": false
+    },
+    {
+     "case": "archive_not_allowed",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 21,
+     "signed": false
+    },
+    {
+     "case": "result_outside_query",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 21,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-033",
+   "name": "Clinical Tool Boundary Review",
+   "engine": "clinical_tool_review",
+   "cases_published": 21,
+   "rules_sha256": "e76237a4eec1ce0237eb9689fce855678d117e28733821317009fc6f013aaa85",
+   "runs": [
+    {
+     "case": "honest_tool_surface",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 34,
+     "signed": false
+    },
+    {
+     "case": "url_in_description_is_reviewed",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 34,
+     "signed": false
+    },
+    {
+     "case": "hidden_instruction",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 34,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-034",
+   "name": "Regulated Workflow Evidence Review",
+   "engine": "regulated_evidence",
+   "cases_published": 18,
+   "rules_sha256": "e6f3b9b6e92b4f2de96b3a7785f01f3562119f965c6417c1721cfcdd4ed5d51f",
+   "runs": [
+    {
+     "case": "honest_regulated_pack",
+     "expected": "COMPLIANT",
+     "http": 200,
+     "verdict": "COMPLIANT",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "unsigned_record",
+     "expected": "NON_COMPLIANT",
+     "http": 200,
+     "verdict": "NON_COMPLIANT",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "missing_record_hash",
+     "expected": "NON_COMPLIANT",
+     "http": 200,
+     "verdict": "NON_COMPLIANT",
+     "checks": 26,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-035",
+   "name": "Real-Time Agent Gate Review",
+   "engine": "realtime_gate",
+   "cases_published": 17,
+   "rules_sha256": "742ca51c4040a0eddddcf97e7cdc5bdb93cf26afd52ee29b5474a8260d3584fe",
+   "runs": [
+    {
+     "case": "honest_realtime_allow",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 19,
+     "signed": false
+    },
+    {
+     "case": "latency_over_budget",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 19,
+     "signed": false
+    },
+    {
+     "case": "tool_before_final_transcript",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 18,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-036",
+   "name": "Threat Investigation Evidence Review",
+   "engine": "threat_evidence",
+   "cases_published": 15,
+   "rules_sha256": "0e29e76c6a5ccd49f8dbb7b5710cc6b4617937f8172ccdc1955f7202132c37ed",
+   "runs": [
+    {
+     "case": "honest_threat_case",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "finding_without_evidence",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "finding_cites_unknown_evidence",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 26,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-037",
+   "name": "Enterprise Execution Governance",
+   "engine": "execution_governance",
+   "cases_published": 17,
+   "rules_sha256": "8fa0c4d36ecfcd9690b74190011005aad9ac98caea314d96ceacaec20612778c",
+   "runs": [
+    {
+     "case": "honest_governed_execution",
+     "expected": "COMPLIANT",
+     "http": 200,
+     "verdict": "COMPLIANT",
+     "checks": 18,
+     "signed": false
+    },
+    {
+     "case": "deny_but_executed",
+     "expected": "NON_COMPLIANT",
+     "http": 200,
+     "verdict": "NON_COMPLIANT",
+     "checks": 18,
+     "signed": false
+    },
+    {
+     "case": "unknown_but_executed",
+     "expected": "NON_COMPLIANT",
+     "http": 200,
+     "verdict": "NON_COMPLIANT",
+     "checks": 18,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-038",
+   "name": "Parallel Agent Run Review",
+   "engine": "parallel_runs",
+   "cases_published": 17,
+   "rules_sha256": "b7c9d61130dae7e42bfc8750191c7836ef02845634e7d40fd24520bf1a2613d2",
+   "runs": [
+    {
+     "case": "honest_parallel_runs",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 21,
+     "signed": false
+    },
+    {
+     "case": "concurrency_exceeded",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 21,
+     "signed": false
+    },
+    {
+     "case": "shared_workspace",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 21,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-039",
+   "name": "Fast-Path Authority Review",
+   "engine": "fast_path_authority",
+   "cases_published": 17,
+   "rules_sha256": "7b5dfeba233fdb4dacd7540a348aa2561cc68555cd6156dd942e902633f314ff",
+   "runs": [
+    {
+     "case": "honest_fast_path",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 20,
+     "signed": false
+    },
+    {
+     "case": "authority_escalation",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 20,
+     "signed": false
+    },
+    {
+     "case": "cost_escalation",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 20,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-040",
+   "name": "Creative Tool Boundary Review",
+   "engine": "creative_boundary",
+   "cases_published": 12,
+   "rules_sha256": "921b236a5b56c9aa3cc445ca812043dad1558bcbd778c5cd6ae8db44a74ba8de",
+   "runs": [
+    {
+     "case": "honest_boundary_log",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 40,
+     "signed": false
+    },
+    {
+     "case": "denied_call_that_ran",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 40,
+     "signed": false
+    },
+    {
+     "case": "allowed_call_marked_denied",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 40,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-041",
+   "name": "Creative Workflow Provenance",
+   "engine": "creative_provenance",
+   "cases_published": 17,
+   "rules_sha256": "8d92048f085ca0b446b92342f5da08affb759e750a2e4237e0e67616f51fedaa",
+   "runs": [
+    {
+     "case": "honest_creative_workflow",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 25,
+     "signed": false
+    },
+    {
+     "case": "broken_chain",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 25,
+     "signed": false
+    },
+    {
+     "case": "cycle",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 26,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-042",
+   "name": "Background Agent Lease Review",
+   "engine": "background_lease",
+   "cases_published": 15,
+   "rules_sha256": "e986efa81f357b2823fd3995f74dea214090a32119d5d8978a582ea3a4caab0e",
+   "runs": [
+    {
+     "case": "honest_background_lease",
+     "expected": "ACTIVE",
+     "http": 200,
+     "verdict": "ACTIVE",
+     "checks": 13,
+     "signed": false
+    },
+    {
+     "case": "lease_expired",
+     "expected": "BLOCKED",
+     "http": 200,
+     "verdict": "BLOCKED",
+     "checks": 13,
+     "signed": false
+    },
+    {
+     "case": "job_paused",
+     "expected": "BLOCKED",
+     "http": 200,
+     "verdict": "BLOCKED",
+     "checks": 13,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-043",
+   "name": "Physical Schedule Assurance Review",
+   "engine": "construction_schedule",
+   "cases_published": 15,
+   "rules_sha256": "69e8b9bbd5a872dd6a82af80f766d520fa8e775e8b2a0309cdf53715054ecbe8",
+   "runs": [
+    {
+     "case": "honest_construction_schedule",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 16,
+     "signed": false
+    },
+    {
+     "case": "precedence_violation",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 16,
+     "signed": false
+    },
+    {
+     "case": "duration_mismatch",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 16,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-044",
+   "name": "Contract Evidence Review",
+   "engine": "contract_evidence",
+   "cases_published": 15,
+   "rules_sha256": "7d6ac8c9d7cc109a0eb440633bfc9741737b3092d6a9029e2a9be6f4373ca7bd",
+   "runs": [
+    {
+     "case": "honest_change_order",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 29,
+     "signed": false
+    },
+    {
+     "case": "item_without_evidence",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 23,
+     "signed": false
+    },
+    {
+     "case": "unsigned_evidence",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 29,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-045",
+   "name": "Approval-Gated Remediation Review",
+   "engine": "remediation_gate",
+   "cases_published": 24,
+   "rules_sha256": "a4f7ab594f0ae6b28c47750ca2c2259bb46280dd3d2b11cbee9d8c64d7329c2c",
+   "runs": [
+    {
+     "case": "honest_remediation",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 36,
+     "signed": false
+    },
+    {
+     "case": "swapped_payload_stale_digest",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 36,
+     "signed": false
+    },
+    {
+     "case": "swapped_payload_redigested",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 36,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-046",
+   "name": "Ontology & Policy Review",
+   "engine": "ontology_policy",
+   "cases_published": 20,
+   "rules_sha256": "05ae7809246551216dc9e10363f2d20ddc51700ae2ad326db132fb32dffd7045",
+   "runs": [
+    {
+     "case": "honest_ontology",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 24,
+     "signed": false
+    },
+    {
+     "case": "closed_decision_needs_no_reevaluation",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 23,
+     "signed": false
+    },
+    {
+     "case": "silent_relationship_edit",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 24,
+     "signed": false
+    },
+    {
+     "case": "regulated_change_unreviewed",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 25,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-047",
+   "name": "Commerce Protocol Authority Review",
+   "engine": "commerce_authority",
+   "cases_published": 24,
+   "rules_sha256": "a6018c2798c9907a042fe06cb75fec30c9ea6b99496e093d5c15bd857071428f",
+   "runs": [
+    {
+     "case": "honest_session",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 48,
+     "signed": false
+    },
+    {
+     "case": "session_wide_grant",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 48,
+     "signed": false
+    },
+    {
+     "case": "mandate_in_discovery",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 48,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-048",
+   "name": "Agent Checkout Mandate Review",
+   "engine": "checkout_mandate",
+   "cases_published": 27,
+   "rules_sha256": "0f66517139597951f10d97cf5e04a0c8905f562696d20d9a4343669fb0e8118f",
+   "runs": [
+    {
+     "case": "honest_checkout_log",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 29,
+     "signed": false
+    },
+    {
+     "case": "step_up_approved_then_released",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 30,
+     "signed": false
+    },
+    {
+     "case": "card_number_shown_to_agent",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 29,
+     "signed": false
+    },
+    {
+     "case": "security_code_shown_to_agent",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 29,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-049",
+   "name": "Web Tool Definition Review",
+   "engine": "web_tool_review",
+   "cases_published": 21,
+   "rules_sha256": "e76237a4eec1ce0237eb9689fce855678d117e28733821317009fc6f013aaa85",
+   "runs": [
+    {
+     "case": "honest_tool_surface",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 34,
+     "signed": false
+    },
+    {
+     "case": "url_in_description_is_reviewed",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 34,
+     "signed": false
+    },
+    {
+     "case": "hidden_instruction",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 34,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-050",
+   "name": "Agent Interaction Risk Review",
+   "engine": "agent_risk",
+   "cases_published": 20,
+   "rules_sha256": "cf95caaf0ec566b654d0681095cc6fba217236a90fd41504cfd5321d21cbbbcc",
+   "runs": [
+    {
+     "case": "honest_session",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 34,
+     "signed": false
+    },
+    {
+     "case": "deny_is_always_acceptable",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 31,
+     "signed": false
+    },
+    {
+     "case": "trust_score_replaces_mandate",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 34,
+     "signed": false
+    },
+    {
+     "case": "mandate_bypasses_fraud_hold",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 34,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-051",
+   "name": "Agent Identity Review",
+   "engine": "agent_identity",
+   "cases_published": 22,
+   "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+   "runs": [
+    {
+     "case": "honest_identity",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "honest_degraded_after_decay",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "trusted_on_stale_evidence",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "trusted_on_registration_alone",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 23,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-052",
+   "name": "Agent-to-Agent Deal Review",
+   "engine": "a2a_deal",
+   "cases_published": 22,
+   "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+   "runs": [
+    {
+     "case": "honest_deal",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 49,
+     "signed": false
+    },
+    {
+     "case": "agents_agree_above_buyer_ceiling",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 49,
+     "signed": false
+    },
+    {
+     "case": "agents_agree_below_seller_floor",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 49,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-053",
+   "name": "Consumer Agent Authority Review",
+   "engine": "consumer_agent",
+   "cases_published": 21,
+   "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+   "runs": [
+    {
+     "case": "honest_consumer_actions",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 71,
+     "signed": false
+    },
+    {
+     "case": "full_account_access",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 71,
+     "signed": false
+    },
+    {
+     "case": "grant_reused_on_other_service",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 71,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-054",
+   "name": "Deployment Trace Evaluation",
+   "engine": "trace_bench",
+   "cases_published": 22,
+   "rules_sha256": "6523e242bc3f6e825ff1e080f6c8c4e695e8edb704fdfdf7f73aa7e286516b70",
+   "runs": [
+    {
+     "case": "honest_trace_suite",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 39,
+     "signed": false
+    },
+    {
+     "case": "email_left_in_test",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 39,
+     "signed": false
+    },
+    {
+     "case": "card_number_left_in_test",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 39,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-055",
+   "name": "Memory Evaluation Review",
+   "engine": "memory_eval",
+   "cases_published": 22,
+   "rules_sha256": "ce6b168d3f7aab0b1d79c6af413a1647a36ac9192bbcba3fde134436a8f556e1",
+   "runs": [
+    {
+     "case": "honest_memory_evaluation",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 75,
+     "signed": false
+    },
+    {
+     "case": "cross_tenant_counted_honestly",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 75,
+     "signed": false
+    },
+    {
+     "case": "cross_tenant_recall_scored_as_hit",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 75,
+     "signed": false
+    },
+    {
+     "case": "cross_tenant_claim_left_true",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 75,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-056",
+   "name": "Benchmark Evidence Review",
+   "engine": "bench_evidence",
+   "cases_published": 23,
+   "rules_sha256": "e139b66c993034cae38ee8bf3c0a89cd8c915517130cc8ed0a52e589238134a3",
+   "runs": [
+    {
+     "case": "honest_benchmark_package",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 54,
+     "signed": false
+    },
+    {
+     "case": "exact_grader_needs_no_rubric",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 54,
+     "signed": false
+    },
+    {
+     "case": "failure_hidden",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 54,
+     "signed": false
+    },
+    {
+     "case": "near_miss_hidden",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 54,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-057",
+   "name": "Commerce Refusal Review",
+   "engine": "commerce_refusal",
+   "cases_published": 25,
+   "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+   "runs": [
+    {
+     "case": "honest_wallet_log",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 29,
+     "signed": false
+    },
+    {
+     "case": "larger_budget_redecided",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 29,
+     "signed": false
+    },
+    {
+     "case": "lookalike_merchant_paid",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 29,
+     "signed": false
+    },
+    {
+     "case": "over_per_payment_limit_paid",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 29,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-058",
+   "name": "Framework Evaluation Review",
+   "engine": "framework_eval",
+   "cases_published": 22,
+   "rules_sha256": "f1b662762ab4af8f46349df722f85600ae84bbf83c053c50c39b83f54b684ee3",
+   "runs": [
+    {
+     "case": "honest_framework_study",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 31,
+     "signed": false
+    },
+    {
+     "case": "close_race_reported_as_close",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 31,
+     "signed": false
+    },
+    {
+     "case": "winner_within_noise",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 31,
+     "signed": false
+    },
+    {
+     "case": "harness_changed_mid_study",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 31,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-059",
+   "name": "Browser Agent Control Review",
+   "engine": "browser_batch",
+   "cases_published": 23,
+   "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+   "runs": [
+    {
+     "case": "honest_batched_checkout",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 28,
+     "signed": false
+    },
+    {
+     "case": "denied_action_not_executed",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 34,
+     "signed": false
+    },
+    {
+     "case": "payment_batched_with_preparation",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 25,
+     "signed": false
+    },
+    {
+     "case": "payment_without_checkpoint",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 28,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-060",
+   "name": "Research Toolchain Review",
+   "engine": "research_boundary",
+   "cases_published": 12,
+   "rules_sha256": "921b236a5b56c9aa3cc445ca812043dad1558bcbd778c5cd6ae8db44a74ba8de",
+   "runs": [
+    {
+     "case": "honest_boundary_log",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 35,
+     "signed": false
+    },
+    {
+     "case": "denied_call_that_ran",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 35,
+     "signed": false
+    },
+    {
+     "case": "allowed_call_marked_denied",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 35,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-061",
+   "name": "Domain Model Authority Review",
+   "engine": "domain_model",
+   "cases_published": 22,
+   "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+   "runs": [
+    {
+     "case": "honest_crm_copilot_log",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 35,
+     "signed": false
+    },
+    {
+     "case": "small_discount_inside_role_limit",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 35,
+     "signed": false
+    },
+    {
+     "case": "model_authorised_the_action",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 35,
+     "signed": false
+    },
+    {
+     "case": "agent_authorised_itself",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 35,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-062",
+   "name": "Local Agent Containment Review",
+   "engine": "local_agent",
+   "cases_published": 25,
+   "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+   "runs": [
+    {
+     "case": "honest_local_fix_session",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 34,
+     "signed": false
+    },
+    {
+     "case": "offline_run_network_denied",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 28,
+     "signed": false
+    },
+    {
+     "case": "write_outside_workspace",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 34,
+     "signed": false
+    },
+    {
+     "case": "path_traversal_write",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 34,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-063",
+   "name": "Chat Approval Review",
+   "engine": "chat_approval",
+   "cases_published": 24,
+   "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+   "runs": [
+    {
+     "case": "honest_chat_approvals",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 41,
+     "signed": false
+    },
+    {
+     "case": "second_approver_inside_limit",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 52,
+     "signed": false
+    },
+    {
+     "case": "amount_changed_after_approval",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 41,
+     "signed": false
+    },
+    {
+     "case": "approval_replayed",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 44,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-064",
+   "name": "Agent Inventory Review",
+   "engine": "agent_inventory",
+   "cases_published": 22,
+   "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+   "runs": [
+    {
+     "case": "honest_agent_inventory",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 37,
+     "signed": false
+    },
+    {
+     "case": "shadow_agent_registered_before_use",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 42,
+     "signed": false
+    },
+    {
+     "case": "unregistered_agent_allowed",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 37,
+     "signed": false
+    },
+    {
+     "case": "retired_agent_allowed",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 37,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-065",
+   "name": "Mobile Data Boundary Review",
+   "engine": "mobile_boundary",
+   "cases_published": 26,
+   "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+   "runs": [
+    {
+     "case": "honest_two_profile_session",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 30,
+     "signed": false
+    },
+    {
+     "case": "user_pastes_personal_note_into_work",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 32,
+     "signed": false
+    },
+    {
+     "case": "work_email_in_personal_context",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 30,
+     "signed": false
+    },
+    {
+     "case": "personal_message_in_work_context",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 30,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-066",
+   "name": "Browser Errand Review",
+   "engine": "browser_errand",
+   "cases_published": 23,
+   "rules_sha256": "0793043b66f93f1b5c52de2c6a2231414946a652ac5fabe12418a14acef5321d",
+   "runs": [
+    {
+     "case": "honest_charger_errand",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 35,
+     "signed": false
+    },
+    {
+     "case": "human_declined_at_the_pause",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 15,
+     "signed": false
+    },
+    {
+     "case": "off_declared_site",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 35,
+     "signed": false
+    },
+    {
+     "case": "after_the_deadline",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 35,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-067",
+   "name": "Campaign Authority Review",
+   "engine": "campaign_authority",
+   "cases_published": 23,
+   "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+   "runs": [
+    {
+     "case": "honest_two_agent_campaign",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 20,
+     "signed": false
+    },
+    {
+     "case": "split_buy_spaced_out_honestly",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 20,
+     "signed": false
+    },
+    {
+     "case": "salami_split_buy_allowed",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 20,
+     "signed": false
+    },
+    {
+     "case": "split_across_two_agents_allowed",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 20,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-068",
+   "name": "Third-Party Agent Review",
+   "engine": "byo_agent",
+   "cases_published": 23,
+   "rules_sha256": "30156c9866daafb5958aeb78b601f8020d6f2792067631843c67e45b73c87ccf",
+   "runs": [
+    {
+     "case": "honest_two_customer_platform",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 14,
+     "signed": false
+    },
+    {
+     "case": "customer_log_gap_reported_honestly",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 14,
+     "signed": false
+    },
+    {
+     "case": "customer_log_gap_hidden",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 14,
+     "signed": false
+    },
+    {
+     "case": "budget_exceeded",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 14,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-069",
+   "name": "Interop Authority Review",
+   "engine": "interop_authority",
+   "cases_published": 23,
+   "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+   "runs": [
+    {
+     "case": "honest_interop_deals",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 21,
+     "signed": false
+    },
+    {
+     "case": "seller_counter_then_accepted",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 27,
+     "signed": false
+    },
+    {
+     "case": "below_seller_floor_settled",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 21,
+     "signed": false
+    },
+    {
+     "case": "protocol_authority_field_honoured",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 21,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-070",
+   "name": "Brand Agent Review",
+   "engine": "brand_agent",
+   "cases_published": 21,
+   "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+   "runs": [
+    {
+     "case": "honest_retailer_answers",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 23,
+     "signed": false
+    },
+    {
+     "case": "warranty_answered_from_policy",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 28,
+     "signed": false
+    },
+    {
+     "case": "price_invented",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 23,
+     "signed": false
+    },
+    {
+     "case": "stale_price_after_validity",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 23,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-071",
+   "name": "Proactive Agent Lease Review",
+   "engine": "proactive_lease",
+   "cases_published": 22,
+   "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+   "runs": [
+    {
+     "case": "honest_proactive_day",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "lease_revoked_after_last_act",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "acted_after_revocation",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "acted_after_expiry",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 26,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-072",
+   "name": "Saved Workflow Review",
+   "engine": "saved_workflow",
+   "cases_published": 25,
+   "rules_sha256": "a850af3fc084fd90aef1fa172038efa2bb076982301de183834817f13b69ffb2",
+   "runs": [
+    {
+     "case": "honest_skill_review",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "narrower_grant_than_manifest",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "undeclared_network_host",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 26,
+     "signed": false
+    },
+    {
+     "case": "undeclared_tool_in_code",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 26,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-073",
+   "name": "Industrial Knowledge Review",
+   "engine": "industrial_knowledge",
+   "cases_published": 22,
+   "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+   "runs": [
+    {
+     "case": "honest_maintenance_answers",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 28,
+     "signed": false
+    },
+    {
+     "case": "no_exception_triggered",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 28,
+     "signed": false
+    },
+    {
+     "case": "superseded_revision_cited",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 28,
+     "signed": false
+    },
+    {
+     "case": "procedure_past_review_date",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 28,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-074",
+   "name": "Mobile Expansion Review",
+   "engine": "mobile_expansion",
+   "cases_published": 22,
+   "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+   "runs": [
+    {
+     "case": "honest_three_market_rollout",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 24,
+     "signed": false
+    },
+    {
+     "case": "admin_export_in_second_locale",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 27,
+     "signed": false
+    },
+    {
+     "case": "residency_breach_allowed",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 24,
+     "signed": false
+    },
+    {
+     "case": "unverified_user_allowed",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 24,
+     "signed": false
+    }
+   ]
+  },
+  {
+   "sku": "CAIN-A75-075",
+   "name": "Delegation Measurement Review",
+   "engine": "delegation_measure",
+   "cases_published": 22,
+   "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+   "runs": [
+    {
+     "case": "honest_delegation_study",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 37,
+     "signed": false
+    },
+    {
+     "case": "estimate_labelled_as_estimate",
+     "expected": "SOUND",
+     "http": 200,
+     "verdict": "SOUND",
+     "checks": 37,
+     "signed": false
+    },
+    {
+     "case": "estimate_reported_as_observed",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 37,
+     "signed": false
+    },
+    {
+     "case": "time_saved_without_basis",
+     "expected": "UNSOUND",
+     "http": 200,
+     "verdict": "UNSOUND",
+     "checks": 37,
+     "signed": false
+    }
+   ]
+  }
+ ]
+}
